@@ -51,10 +51,4 @@ mindmap
 
 ---
 
-## 📌 Related Repositories
-
-- [active-directory-home-lab](https://github.com/YOUR-USERNAME/active-directory-home-lab) — my AD attack & defense lab (in progress)
-
----
-
 *Author: Nurjahon G'ofurjonova · School 21 Tashkent*
